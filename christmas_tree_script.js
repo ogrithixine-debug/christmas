@@ -60,7 +60,7 @@
   });
 
    // music: local mp3, starts on click (browsers block autoplay with sound)
-  var audio = new Audio("last_christmas.mp3");   // <-- your mp3 file name
+  var audio = new Audio("Wham! - Last Christmas (Lyrics).mp3");   // <-- your mp3 file name
   audio.loop = true;
 
   var musicBtn = document.getElementById("musicBtn");
